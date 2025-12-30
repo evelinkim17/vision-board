@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title >VisionCraft</title>
+   <link rel="icon" type="image/png" href="asset/favicon.ico">
+  
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+  
+    <div class="sidebar">
+      <h1>Vision Studio</h1>
+
+      <label for="goals">What are your core goals?</label>
+      <textarea id="goals" placeholder="Travel, Financial Freedom, Peace"></textarea>
+
+      <label for="priority">Focus Level</label>
+      <select id="priority">
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+      </select>
+
+      <label for="timeline">Timeline</label>
+      <select id="timeline">
+        <option>1 Month</option>
+        <option>3 Months</option>
+        <option>1 Year</option>
+      </select>
+
+      <button onclick="generateBoard()">Visualize</button>
+
+      <button id="downloadBtn" onclick="downloadBoard()" class="download-btn">Download Vision Board</button>
+
+    </div>
+
+    <div class="board-area">
+      <div id="board"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</body>
+</html>
+
+
